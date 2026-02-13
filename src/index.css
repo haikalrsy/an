@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Indie+Flower&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- CUSTOM FONTS --- */
+.font-script {
+  font-family: 'Great Vibes', cursive;
+}
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
+.font-handwriting {
+  font-family: 'Indie Flower', cursive;
+}
+
+@font-face {
+  font-family: "blancindy";
+  src: url("./assets/font/Blacindy\ DEMO\ VERSION.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* --- CUSTOM PATTERNS --- */
+/* Garis-garis Pink (Stripes) */
+.bg-stripes {
+  background-color: #fffbf0;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 20px,
+    #ffe4e1 20px,
+    #ffe4e1 40px
+  );
+}
+
+/* Kotak-kotak (Gingham) untuk bagian bawah */
+.bg-gingham {
+  background-color: #720e1e;
+  background-image: 
+    linear-gradient(rgba(255,255,255,.1) 50%, transparent 50%),
+    linear-gradient(90deg, rgba(255,255,255,.1) 50%, transparent 50%);
+  background-size: 50px 50px;
+}
+
+/* Hilangkan Scrollbar di Kalender */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Animasi Bunga Pelan */
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-bounce-slow {
+  animation: bounce-slow 3s infinite ease-in-out;
+}
+/* Efek Bingkai Emas Vintage */
+.vintage-gold-frame {
+  background: linear-gradient(45deg, #ffffff, #ffffff, #ffffff, #ffffff, #ffffff);
+  padding: 10px;
+  box-shadow: 
+    0 0 5px rgba(0,0,0,0.8),
+    inset 0 0 10px rgba(0,0,0,0.5);
+  border-radius: 4px;
+}
+
+/* Bingkai Hati */
+.heart-shape-frame {
+  background: linear-gradient(45deg, #ffffff, #ffffff, #ffffff);
+  padding: 8px;
+  clip-path: path("M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z");
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5); /* Note: shadow on clip-path elements is tricky, filter drop-shadow is better */
+  filter: drop-shadow(0 0 5px rgba(184, 134, 11, 0.8));
+}
+
+/* Teks Bersinar (Glowing Text) */
+.glowing-text {
+  text-shadow: 
+    0 0 5px #fff, 
+    0 0 10px #fff, 
+    0 0 20px #ff00de, 
+    0 0 30px #ff00de, 
+    0 0 40px #ff00de;
+}
